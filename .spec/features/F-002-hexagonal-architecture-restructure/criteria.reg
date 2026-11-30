@@ -1,0 +1,7 @@
+#AC-id	U-id	descricao	T-id
+AC-001	U-001	Pastas app/controllers/, app/services/, app/repositories/ e app/models/ existem como pacotes Python com __init__.py	T-SPEC
+AC-002	U-002	/health movido para app/controllers/ e delega a service em app/services/; app/main.py registra router; TestClient responde 200 {"status":"ok"}	T-SPEC
+AC-003	U-002	engine, SessionLocal e Base movidos de app/db.py para app/infrastructure/db.py	T-SPEC
+AC-004	U-002	Modelo Item em app/models/ e repository em app/repositories/ usando SessionLocal	T-SPEC
+AC-005	U-002	alembic/env.py importa Base/modelos dos novos caminhos; migração inicial 58652ec6d968 consistente	T-SPEC
+AC-006	U-003	pytest roda suíte completa com exit 0 via uv	T-SPEC

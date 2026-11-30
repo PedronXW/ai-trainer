@@ -1,0 +1,5 @@
+#id	tipo	status	texto
+A-001	assumption	confirmada	Layout hexagonal com pacotes sob app/ (controllers/services/repositories/models)
+A-002	assumption	confirmada	Escopo do refactor: mover /health e o modelo Item para a estrutura (estrutura real, não pastas vazias)
+A-003	assumption	confirmada	db.py (engine/SessionLocal/Base) movido para a infraestrutura hexagonal (app/infrastructure/)
+A-004	assumption	confirmada	Alembic continua funcionando com os novos caminhos de import
