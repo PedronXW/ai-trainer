@@ -1,0 +1,7 @@
+#AC-id	comando-teste	T-id	status	sha	strict
+AC-001	.venv/bin/python -m pytest tests/test_scaffold.py::test_pyproject_declares_deps_and_uv_lock -q	T-SPEC	proven	eff660d	0
+AC-002	.venv/bin/python -m pytest tests/test_health.py::test_health_returns_200 -q	T-SPEC	proven	eff660d	0
+AC-003	.venv/bin/python -m pytest tests/test_scaffold.py::test_docker_compose_defines_postgres16_with_pgvector -q	T-SPEC	proven	eff660d	0
+AC-004	.venv/bin/python -m pytest -q	T-SPEC	proven	eff660d	0
+AC-005	.venv/bin/python -m pytest tests/test_scaffold.py::test_sqlalchemy_configured -q	T-SPEC	proven	eff660d	0
+AC-006	.venv/bin/python -m pytest tests/test_scaffold.py::test_alembic_configured_with_migration -q	T-SPEC	proven	eff660d	0

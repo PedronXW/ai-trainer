@@ -1,0 +1,7 @@
+#AC-id	U-id	descricao	T-id
+AC-001	U-001	pyproject.toml declara fastapi, uvicorn, sqlalchemy e alembic; existe uv.lock; app com rota /health que retorna 200	T-SPEC
+AC-002	U-001	TestClient do FastAPI responde 200 em GET /health	T-SPEC
+AC-003	U-002	docker-compose.yaml define pgvector/pgvector:pg16 com init SQL habilitando extensão vector	T-SPEC
+AC-004	U-003	pytest roda os testes com exit 0 via uv (prova executável)	T-SPEC
+AC-005	U-004	SQLAlchemy configurado: engine/base e modelo de exemplo existem em app/	T-SPEC
+AC-006	U-004	alembic.ini e alembic/env.py existem e há migração inicial em alembic/versions/	T-SPEC
