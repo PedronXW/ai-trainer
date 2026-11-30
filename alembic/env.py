@@ -6,8 +6,8 @@ from sqlalchemy import pool
 
 from alembic import context
 
-from app.db import Base
-from app import models  # noqa: F401  (registra modelos em Base.metadata)
+from app.infrastructure.db import Base
+from app.models import item  # noqa: F401  (registra modelos em Base.metadata)
 
 config = context.config
 

@@ -1,8 +1,6 @@
 from fastapi import FastAPI
 
+from app.controllers.health import router as health_router
+
 app = FastAPI(title="AI Trainer", version="0.1.0")
-
-
-@app.get("/health")
-async def health() -> dict[str, str]:
-    return {"status": "ok"}
+app.include_router(health_router)
